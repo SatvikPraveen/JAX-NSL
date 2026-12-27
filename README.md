@@ -119,3 +119,7 @@ in `docs/` (Sphinx, `make docs`).
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
